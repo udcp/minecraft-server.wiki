@@ -1,5 +1,3 @@
-# Modded server
-
 ## Information
 
 - Address: minecraft.udcp.info
