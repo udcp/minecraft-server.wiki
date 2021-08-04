@@ -1,5 +1,5 @@
 UDCP Minecraft Server
 =====================
 
-- [[Vanila Server]]
+- [[Vanilla Server]]
 - [[Mod Server]]
